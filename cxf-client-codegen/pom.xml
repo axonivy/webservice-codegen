@@ -15,7 +15,7 @@
     <maven.compiler.target>25</maven.compiler.target>
     <maven.version>3.10.3</maven.version>
 
-    <cxf.version>4.2.4</cxf.version>
+    <cxf.version>4.2.5</cxf.version>
     <cxf.xjc.version>4.2.1</cxf.xjc.version>
     <jaxb.plugins.version>4.0.16</jaxb.plugins.version>
     <jaxb.version>4.0.10</jaxb.version>
